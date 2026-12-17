@@ -11,7 +11,6 @@ Installing the apps from this list will provide you with a fully functioning, st
 ## 🚀 Setup Instructions
 
 1. **Download the Export File**  
-
    📥 Download the [`obtainx-export.json`](./obtainx-export.json) file from this repository.
 
 2. **Install ObtainX**  
@@ -21,7 +20,7 @@ Installing the apps from this list will provide you with a fully functioning, st
    ⚙️ Open ObtainX and go to **Backup** ➡️ **ObtainX import**, then choose your downloaded `obtainx-export.json` file.
 
 4. **Add GitHub PAT (Recommended)**  
-   🔑 Go to **Settings** ➡️ **GitHub PAT** and add your GitHub Personal Access Token. This prevents API rate limiting when scraping updates.
+   🔑 Go to **Settings** ➡️ **Access tokens** and add your GitHub Personal Access Token. This prevents API rate limiting when scraping updates.
 
 5. **Configure Automated Installs (Highly Recommended)**  
    ⚡ Install **InstallerX Revived** first. Select an available privilege. Edit the default profile so **Install mode** is set to `Auto notification`. This will remove tedious button presses from the app install process.
@@ -44,13 +43,14 @@ A curated list of core tools categorized by function to give you an immediate bi
 | App | Package Name | Description |
 | :--- | :--- | :--- |
 | **BakaSU** | `com.resukisu.resukisu` | Open-source root manager and su provider. |
+| **Magisk** | `com.topjohnwu.magisk` | Open-source root manager, image patcher, and module framework. |
 | **Aegis** | `com.beemdevelopment.aegis` | 2FA token generator with local encrypted backups. |
 | **Keyguard** | `com.artemchep.keyguard` | Lightweight native client for Bitwarden. |
 | **Tailscale** | `com.tailscale.ipn` | Zero-config mesh VPN client built on WireGuard. |
 | **PrivateDNSAndroid** | `ru.karasevm.privatednstoggle` | Quick settings tile to quickly switch private DNS servers. |
 | **Syncthing-Fork** | `com.github.catfriend1.syncthingfork` | Advanced Syncthing wrapper with granular run conditions (Wi-Fi, battery, charging) for local-only data sync. |
 | **MiXplorer** | `com.mixplorer.beta` | Advanced file manager with network and root access options. |
-| **EdgeX** | `com.fan.edgex` | Root-enabled edge gesture and shortcut framework. |
+| **ReTerminal** | `com.rk.terminal` | Open-source terminal emulator for Android. |
 | **Coffee** | `com.github.muellerma.coffee` | Quick settings tile to keep the screen awake. |
 
 ### 🧩 microG Framework
@@ -58,7 +58,6 @@ A curated list of core tools categorized by function to give you an immediate bi
 | :--- | :--- | :--- |
 | **microG Services** | `com.google.android.gms` | FOSS framework for sandboxed Google Play Services and push notifications. |
 | **microG Companion** | `com.android.vending` | FakeStore/vending companion facilitating in-app purchases and Store-dependent app functionality. |
-| **microG Services Proxy** | `com.google.android.gsf` | Legacy proxy provider allowing GCM push notifications on older frameworks. |
 
 ### 🌐 Browsing, Communication & Productivity
 | App | Package Name | Description |
@@ -68,21 +67,25 @@ A curated list of core tools categorized by function to give you an immediate bi
 | **Niagram** | `top.nkbe.niagram` | Advanced Telegram client frontend with enhanced privacy modifications. |
 | **Gloom** | `dev.materii.gloom` | Material-designed client for GitHub. |
 | **RikkaHub** | `me.rerere.rikkahub` | Multi-model AI chat and workspace client for Android. |
+| **Webmini** | `com.webmini.app` | Lightweight Kotlin web wrapper and digital assistant client for Gemini. |
+| **Vela Maps** | `app.vela` | Open-source mapping and turn-by-turn navigation client. |
 | **Etar Calendar** | `ws.xsoh.etar` | Lightweight open-source calendar app. |
 | **DAVx⁵** | `at.bitfire.davdroid` | CalDAV/CardDAV sync client for contacts and calendars. |
 | **jtx Board** | `at.techbee.jtx` | VJournal-compatible diary, notes, and task board. |
+| **LibreraX** | `com.librerax` | Ebook, PDF, and document reader based on MuPDF. |
 | **Breezy Weather** | `org.breezyweather` | Material You weather app using open data sources. |
 
-### 🎬 Entertainment & Media
+### 🎬 Entertainment, Media & Camera
 | App | Package Name | Description |
 | :--- | :--- | :--- |
 | **LibreTube** | `com.github.libretube` | Alternative YouTube frontend built to bypass tracking. |
-| **Cloudstream** | `com.lagradost.cloudstream3` | Modular media streaming engine. |
-| **Skipii** | `com.skipii` | Optimized media and video streaming client wrapper. |
+| **Flow** | `io.github.aedev.flow` | Feature-rich open-source YouTube and music streaming client. |
+| **LastWave** | `com.lastwave.app` | Native music streaming and high-resolution audio player with synced lyrics. |
+| **CloudStream** | `com.lagradost.cloudstream3` | Modular media streaming engine. |
 | **mpvEx** | `app.marlboroadvance.mpvex` | Gesture-based video player using the MPV core. |
-| **VIVI** | `com.vivi.vivimusic` | Open-source music streaming client. |
 | **Lissen** | `org.grakovne.lissen` | Dedicated, modern client for self-hosted Audiobookshelf servers. |
 | **AntennaPod** | `de.danoeh.antennapod` | Podcast player and subscription manager. |
+| **Photon Camera** | `com.hinnka.mycamera` | Open-source computational photography and Pro camera app. |
 
 ### 🏠 Self-Hosted, Wearables & Hardware
 | App | Package Name | Description |
