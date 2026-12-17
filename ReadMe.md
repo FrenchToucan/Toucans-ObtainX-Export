@@ -23,7 +23,7 @@ Installing the apps from this list will provide you with a fully functioning, st
    🔑 Go to **Settings** ➡️ **Access tokens** and add your GitHub Personal Access Token. This prevents API rate limiting when scraping updates.
 
 5. **Configure Automated Installs (Highly Recommended)**  
-   ⚡ Install **InstallerX Revived** first. Select an available privilege. Edit the default profile so **Install mode** is set to `Auto notification`. This will remove tedious button presses from the app install process.
+   ⚡ Install **InstallerX Revived** first by downloading through ObtainX and manually installing it. Select an available privilege. Edit the default profile so **Install mode** is set to `Auto notification`. This will remove tedious button presses from the app install process.
 
 ---
 
