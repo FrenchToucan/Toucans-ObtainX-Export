@@ -1,5 +1,6 @@
-# Toucans-ObtainX-Export
-
+<p align="center">
+  <img src="./banner.jpg" alt="Toucans-ObtainX-Export Banner" width="100%" />
+</p>
 A one-stop shop to a clean, open-source (and Material Design 3) maximizing Android device via ObtainX.
 
 This repository contains my ever-evolving **ObtainX** export. I have completely revamped this list to focus on keeping only what I consider the absolute best app for each role. Where necessary, custom regex filters are baked into the export to ensure a seamless, one-touch install/update experience—no manual choosing between multiple architecture variants or build flavors. 
