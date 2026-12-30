@@ -91,10 +91,10 @@ A curated list of core tools categorized by function to give you an immediate bi
 | App | Package Name | Description |
 | :--- | :--- | :--- |
 | **Home Assistant** | `io.homeassistant.companion.android.minimal` | Home automation and management (requires Home Assistant server). |
-| **Immich** | `app.alextran.immich` | Self-hosted photo and video backup client. |
-| **SparkyFitness** | `com.SparkyApps.SparkyFitnessMobile` | Self-hosted, privacy-first workout tracker, meal logger, and analytics client. |
+| **Immich** | `app.alextran.immich` | Photo and video management (requires Immich server). |
+| **SparkyFitness** | `com.SparkyApps.SparkyFitnessMobile` | Workout tracker, meal logger, and analytics client (requires SparkyFitness server). |
 | **Gadgetbridge** | `nodomain.freeyourgadget.gadgetbridge` | Offline health and fitness tracker companion for wearables. |
-| **CAPod** | `eu.darken.capod` | Earbud status monitor for AirPods. |
+| **CAPod** | `eu.darken.capod` | Status monitor and controls for AirPods. |
 
 ### 🎨 UI Mods, Theming & Icon Packs
 | App | Package Name | Description |
