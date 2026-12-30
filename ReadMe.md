@@ -24,7 +24,7 @@ Installing the apps from this list will provide you with a fully functioning, st
    🔑 Go to **Settings** ➡️ **Access tokens** and add your GitHub Personal Access Token. This prevents API rate limiting when scraping updates.
 
 5. **Configure Automated Installs (Highly Recommended)**  
-   ⚡ Install **InstallerX Revived** first by downloading through ObtainX and manually installing it. Select an available privilege. Edit the default profile so **Install mode** is set to `Auto notification`. This will remove tedious button presses from the app install process.
+   ⚡ Install **InstallerX Revived**. Select an available privilege. Edit the default profile so **Install mode** is set to `Auto notification`. This will remove tedious button presses from the app install process.
 
 ---
 
@@ -43,7 +43,7 @@ A curated list of core tools categorized by function to give you an immediate bi
 ### 🛡️ System, Root & Network Utilities
 | App | Package Name | Description |
 | :--- | :--- | :--- |
-| **BakaSU** | `com.resukisu.resukisu` | Open-source root manager and su provider. |
+| **BakaSU** | `com.resukisu.resukisu` | Open-source root manager, image patcher, and module framework. |
 | **Magisk** | `com.topjohnwu.magisk` | Open-source root manager, image patcher, and module framework. |
 | **Aegis** | `com.beemdevelopment.aegis` | 2FA token generator with local encrypted backups. |
 | **Keyguard** | `com.artemchep.keyguard` | Lightweight native client for Bitwarden. |
@@ -79,7 +79,6 @@ A curated list of core tools categorized by function to give you an immediate bi
 ### 🎬 Entertainment, Media & Camera
 | App | Package Name | Description |
 | :--- | :--- | :--- |
-| **LibreTube** | `com.github.libretube` | Alternative YouTube frontend built to bypass tracking. |
 | **Flow** | `io.github.aedev.flow` | Feature-rich open-source YouTube and music streaming client. |
 | **LastWave** | `com.lastwave.app` | Native music streaming and high-resolution audio player with synced lyrics. |
 | **CloudStream** | `com.lagradost.cloudstream3` | Modular media streaming engine. |
@@ -95,8 +94,7 @@ A curated list of core tools categorized by function to give you an immediate bi
 | **Immich** | `app.alextran.immich` | Self-hosted photo and video backup client. |
 | **SparkyFitness** | `com.SparkyApps.SparkyFitnessMobile` | Self-hosted, privacy-first workout tracker, meal logger, and analytics client. |
 | **Gadgetbridge** | `nodomain.freeyourgadget.gadgetbridge` | Offline health and fitness tracker companion for wearables. |
-| **CAPod** | `eu.darken.capod` | Earbud status monitor for AirPods and alternatives. |
-| **LibrePods** | `me.kavishdevar.librepods` | Modern, open-source companion app and battery monitor for AirPods. |
+| **CAPod** | `eu.darken.capod` | Earbud status monitor for AirPods. |
 
 ### 🎨 UI Mods, Theming & Icon Packs
 | App | Package Name | Description |
